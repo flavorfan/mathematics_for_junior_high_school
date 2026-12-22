@@ -1,0 +1,26 @@
+schema: spec-driven
+
+# Project context (optional)
+# Add only constraints that should guide OpenSpec artifacts and workflows.
+# Include constraints an agent cannot infer by reading the code.
+# Keep general project documentation and discoverable codebase facts out.
+# Example:
+#   context: |
+#     Designs and tasks must cover Windows, macOS, and Linux
+#     Write all artifacts in Spanish
+
+rules:
+  proposal:
+    - Before writing the proposal, use the grill-me skill to clarify the request.
+  design:
+    - Use the c4-diagrams skill to clarify architecture before detailed design.
+
+operations:
+  apply:
+    guidance:
+      - Follow the openspec-git-discipline skill before applying this change.
+  archive:
+    guidance:
+      - Follow the openspec-git-discipline skill before archiving this change.
+
+
